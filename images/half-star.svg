@@ -1,0 +1,9 @@
+<svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="half-fill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="50%" stop-color="#F0E7C2" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.15" />
+    </linearGradient>
+  </defs>
+  <path d="M6.34036 9.66667L2.42181 12.0601L3.48721 7.59373L0 4.60655L4.57702 4.23961L6.34036 0L8.10376 4.23961L12.6808 4.60655L9.19356 7.59373L10.259 12.0601L6.34036 9.66667Z" fill="url(#half-fill)"/>
+</svg>
